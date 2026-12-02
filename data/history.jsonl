@@ -2838,7 +2838,7 @@
 {"date": "2026-11-29", "entity": "birkenstock", "wiki_views": 277}
 {"date": "2026-11-29", "entity": "bloom_energy", "news_articles": 0.0, "wiki_views": 195}
 {"date": "2026-11-29", "entity": "celsius", "news_articles": 0.0, "wiki_views": 410}
-{"date": "2026-11-29", "entity": "crispr", "news_articles": 0.0024, "wiki_views": 26}
+{"date": "2026-11-29", "entity": "crispr", "news_articles": 0.0015, "wiki_views": 26}
 {"date": "2026-11-29", "entity": "crocs", "news_articles": 0.0, "wiki_views": 517}
 {"date": "2026-11-29", "entity": "deckers", "news_articles": 0.0, "wiki_views": 276}
 {"date": "2026-11-29", "entity": "dutch_bros", "wiki_views": 5}
@@ -2848,18 +2848,36 @@
 {"date": "2026-11-29", "entity": "popmart", "news_articles": 0.0029, "wiki_views": 386}
 {"date": "2026-11-29", "entity": "robinhood", "news_articles": 0.0, "wiki_views": 225}
 {"date": "2026-11-29", "entity": "tesla", "wiki_views": 2439}
-{"close": 429.6499938964844, "date": "2026-11-30", "entity": "amd", "news_articles": 0.0561, "volume": 0.0}
-{"close": 145.375, "date": "2026-11-30", "entity": "atlassian", "volume": 0.0}
-{"close": 34.560001373291016, "date": "2026-11-30", "entity": "birkenstock", "volume": 0.0}
-{"close": 174.91000366210938, "date": "2026-11-30", "entity": "bloom_energy", "news_articles": 0.0086, "volume": 0.0}
-{"close": 31.81999969482422, "date": "2026-11-30", "entity": "celsius", "news_articles": 0.0, "volume": 0.0}
-{"close": 43.04999923706055, "date": "2026-11-30", "entity": "crispr", "volume": 0.0}
-{"close": 162.77000427246094, "date": "2026-11-30", "entity": "crocs", "news_articles": 0.0, "volume": 0.0}
-{"close": 83.0999984741211, "date": "2026-11-30", "entity": "deckers", "news_articles": 0.0, "volume": 0.0}
-{"close": 37.08440017700195, "date": "2026-11-30", "entity": "dutch_bros", "volume": 0.0}
-{"close": 115.4800033569336, "date": "2026-11-30", "entity": "elf", "volume": 0.0}
-{"close": 13.930000305175781, "date": "2026-11-30", "entity": "oddity", "volume": 0.0}
-{"close": 31.094999313354492, "date": "2026-11-30", "entity": "onon", "volume": 0.0}
-{"date": "2026-11-30", "entity": "popmart", "news_articles": 0.0}
-{"close": 68.57499694824219, "date": "2026-11-30", "entity": "robinhood", "volume": 0.0}
-{"close": 413.04998779296875, "date": "2026-11-30", "entity": "tesla", "volume": 0.0}
+{"close": 427.7799987792969, "date": "2026-11-30", "entity": "amd", "news_articles": 0.0561, "volume": 28664100.0, "wiki_views": 110}
+{"close": 144.97999572753906, "date": "2026-11-30", "entity": "atlassian", "volume": 2953400.0, "wiki_views": 565}
+{"close": 34.47999954223633, "date": "2026-11-30", "entity": "birkenstock", "volume": 1618900.0, "wiki_views": 245}
+{"close": 192.4199981689453, "date": "2026-11-30", "entity": "bloom_energy", "news_articles": 0.0086, "volume": 26823100.0, "wiki_views": 535}
+{"close": 32.15999984741211, "date": "2026-11-30", "entity": "celsius", "news_articles": 0.0, "volume": 7139000.0, "wiki_views": 259}
+{"close": 43.400001525878906, "date": "2026-11-30", "entity": "crispr", "news_articles": 0.0, "volume": 1605000.0, "wiki_views": 31}
+{"close": 160.92999267578125, "date": "2026-11-30", "entity": "crocs", "news_articles": 0.0, "volume": 1747500.0, "wiki_views": 519}
+{"close": 83.41999816894531, "date": "2026-11-30", "entity": "deckers", "news_articles": 0.0, "volume": 18756300.0, "wiki_views": 305}
+{"close": 36.939998626708984, "date": "2026-11-30", "entity": "dutch_bros", "volume": 3341200.0, "wiki_views": 3}
+{"close": 115.72000122070312, "date": "2026-11-30", "entity": "elf", "volume": 1471900.0, "wiki_views": 273}
+{"close": 13.75, "date": "2026-11-30", "entity": "oddity", "volume": 976800.0, "wiki_views": 25}
+{"close": 30.90999984741211, "date": "2026-11-30", "entity": "onon", "volume": 6211800.0, "wiki_views": 701}
+{"close": 139.89999389648438, "date": "2026-11-30", "entity": "popmart", "news_articles": 0.0, "volume": 6599084.0, "wiki_views": 274}
+{"close": 69.30999755859375, "date": "2026-11-30", "entity": "robinhood", "volume": 18178900.0, "wiki_views": 215}
+{"close": 413.7300109863281, "date": "2026-11-30", "entity": "tesla", "volume": 46547300.0, "wiki_views": 2600}
+{"close": 463.70001220703125, "date": "2026-12-01", "entity": "amd", "volume": 29646200.0, "wiki_views": 108}
+{"close": 146.1300048828125, "date": "2026-12-01", "entity": "atlassian", "volume": 2557000.0, "wiki_views": 616}
+{"close": 33.9900016784668, "date": "2026-12-01", "entity": "birkenstock", "volume": 1424200.0, "wiki_views": 237}
+{"close": 227.22000122070312, "date": "2026-12-01", "entity": "bloom_energy", "volume": 41522200.0, "wiki_views": 2076}
+{"close": 32.61000061035156, "date": "2026-12-01", "entity": "celsius", "news_articles": 0.0049, "volume": 10754700.0, "wiki_views": 271}
+{"close": 45.599998474121094, "date": "2026-12-01", "entity": "crispr", "news_articles": 0.0, "volume": 1405100.0, "wiki_views": 60}
+{"close": 162.02999877929688, "date": "2026-12-01", "entity": "crocs", "volume": 1554300.0, "wiki_views": 470}
+{"close": 81.66000366210938, "date": "2026-12-01", "entity": "deckers", "volume": 4021300.0, "wiki_views": 268}
+{"close": 36.630001068115234, "date": "2026-12-01", "entity": "dutch_bros", "volume": 2452700.0, "wiki_views": 4}
+{"close": 119.87999725341797, "date": "2026-12-01", "entity": "elf", "volume": 1671700.0, "wiki_views": 254}
+{"close": 13.479999542236328, "date": "2026-12-01", "entity": "oddity", "volume": 749900.0, "wiki_views": 12}
+{"close": 31.239999771118164, "date": "2026-12-01", "entity": "onon", "volume": 5857900.0, "wiki_views": 609}
+{"close": 138.39999389648438, "date": "2026-12-01", "entity": "popmart", "volume": 4002183.0, "wiki_views": 255}
+{"close": 73.83000183105469, "date": "2026-12-01", "entity": "robinhood", "volume": 24976800.0, "wiki_views": 233}
+{"close": 424.4599914550781, "date": "2026-12-01", "entity": "tesla", "volume": 34953000.0, "wiki_views": 2487}
+{"date": "2026-12-02", "entity": "celsius", "news_articles": 0.0139}
+{"date": "2026-12-02", "entity": "crispr", "news_articles": 0.0}
+{"close": 134.8000030517578, "date": "2026-12-02", "entity": "popmart", "volume": 0.0}
