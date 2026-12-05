@@ -2861,7 +2861,7 @@
 {"close": 13.75, "date": "2026-11-30", "entity": "oddity", "volume": 976800.0, "wiki_views": 25}
 {"close": 30.90999984741211, "date": "2026-11-30", "entity": "onon", "news_articles": 0.6863, "volume": 6211800.0, "wiki_views": 701}
 {"close": 139.89999389648438, "date": "2026-11-30", "entity": "popmart", "news_articles": 0.0, "volume": 6599084.0, "wiki_views": 274}
-{"close": 69.30999755859375, "date": "2026-11-30", "entity": "robinhood", "volume": 18178900.0, "wiki_views": 215}
+{"close": 69.30999755859375, "date": "2026-11-30", "entity": "robinhood", "news_articles": 0.0, "volume": 18178900.0, "wiki_views": 215}
 {"close": 413.7300109863281, "date": "2026-11-30", "entity": "tesla", "volume": 46547300.0, "wiki_views": 2600}
 {"close": 463.70001220703125, "date": "2026-12-01", "entity": "amd", "volume": 29855700.0, "wiki_views": 108}
 {"close": 146.1300048828125, "date": "2026-12-01", "entity": "atlassian", "volume": 2557000.0, "wiki_views": 616}
@@ -2876,7 +2876,7 @@
 {"close": 13.479999542236328, "date": "2026-12-01", "entity": "oddity", "volume": 749900.0, "wiki_views": 12}
 {"close": 31.239999771118164, "date": "2026-12-01", "entity": "onon", "news_articles": 0.4206, "volume": 5857900.0, "wiki_views": 609}
 {"close": 138.39999389648438, "date": "2026-12-01", "entity": "popmart", "news_articles": 0.0, "volume": 4002183.0, "wiki_views": 255}
-{"close": 73.83000183105469, "date": "2026-12-01", "entity": "robinhood", "volume": 25067100.0, "wiki_views": 233}
+{"close": 73.83000183105469, "date": "2026-12-01", "entity": "robinhood", "news_articles": 0.0, "volume": 25067100.0, "wiki_views": 233}
 {"close": 424.4599914550781, "date": "2026-12-01", "entity": "tesla", "volume": 35038900.0, "wiki_views": 2487}
 {"close": 457.75, "date": "2026-12-02", "entity": "amd", "volume": 23123900.0, "wiki_views": 192}
 {"close": 144.77000427246094, "date": "2026-12-02", "entity": "atlassian", "volume": 2973900.0, "wiki_views": 666}
@@ -2891,14 +2891,14 @@
 {"close": 13.920000076293945, "date": "2026-12-02", "entity": "oddity", "volume": 615600.0, "wiki_views": 21}
 {"close": 30.739999771118164, "date": "2026-12-02", "entity": "onon", "news_articles": 0.4981, "volume": 4628100.0, "wiki_views": 566}
 {"close": 135.1999969482422, "date": "2026-12-02", "entity": "popmart", "news_articles": 0.0, "volume": 4618123.0, "wiki_views": 275}
-{"close": 75.41999816894531, "date": "2026-12-02", "entity": "robinhood", "volume": 17122500.0, "wiki_views": 297}
+{"close": 75.41999816894531, "date": "2026-12-02", "entity": "robinhood", "news_articles": 0.0123, "volume": 17122500.0, "wiki_views": 297}
 {"close": 424.5899963378906, "date": "2026-12-02", "entity": "tesla", "volume": 26108400.0, "wiki_views": 3218}
 {"close": 490.42999267578125, "date": "2026-12-03", "entity": "amd", "volume": 28221400.0, "wiki_views": 125}
 {"close": 142.3300018310547, "date": "2026-12-03", "entity": "atlassian", "volume": 3214800.0, "wiki_views": 569}
 {"close": 34.15999984741211, "date": "2026-12-03", "entity": "birkenstock", "volume": 1615100.0, "wiki_views": 276}
 {"close": 227.17999267578125, "date": "2026-12-03", "entity": "bloom_energy", "news_articles": 0.0, "volume": 13031700.0, "wiki_views": 516}
 {"close": 33.58000183105469, "date": "2026-12-03", "entity": "celsius", "news_articles": 0.0, "volume": 8726300.0, "wiki_views": 414}
-{"close": 47.27000045776367, "date": "2026-12-03", "entity": "crispr", "volume": 858000.0, "wiki_views": 44}
+{"close": 47.27000045776367, "date": "2026-12-03", "entity": "crispr", "news_articles": 0.0, "volume": 858000.0, "wiki_views": 44}
 {"close": 164.61000061035156, "date": "2026-12-03", "entity": "crocs", "volume": 915300.0, "wiki_views": 441}
 {"close": 80.9800033569336, "date": "2026-12-03", "entity": "deckers", "news_articles": 0.0, "volume": 3874400.0, "wiki_views": 272}
 {"close": 36.43000030517578, "date": "2026-12-03", "entity": "dutch_bros", "news_articles": 0.0, "volume": 2206100.0, "wiki_views": 4}
@@ -2906,11 +2906,23 @@
 {"close": 13.739999771118164, "date": "2026-12-03", "entity": "oddity", "volume": 582100.0, "wiki_views": 12}
 {"close": 31.469999313354492, "date": "2026-12-03", "entity": "onon", "news_articles": 0.4288, "volume": 5745200.0, "wiki_views": 536}
 {"close": 132.3000030517578, "date": "2026-12-03", "entity": "popmart", "news_articles": 0.0, "volume": 5185117.0, "wiki_views": 196}
-{"close": 73.19999694824219, "date": "2026-12-03", "entity": "robinhood", "volume": 31652500.0, "wiki_views": 285}
+{"close": 73.19999694824219, "date": "2026-12-03", "entity": "robinhood", "news_articles": 0.0074, "volume": 31652500.0, "wiki_views": 285}
 {"close": 424.760009765625, "date": "2026-12-03", "entity": "tesla", "volume": 25044400.0, "wiki_views": 2496}
-{"date": "2026-12-04", "entity": "bloom_energy", "news_articles": 0.0}
-{"date": "2026-12-04", "entity": "celsius", "news_articles": 0.0}
-{"date": "2026-12-04", "entity": "dutch_bros", "news_articles": 0.0}
-{"date": "2026-12-04", "entity": "elf", "news_articles": 0.0}
-{"date": "2026-12-04", "entity": "onon", "news_articles": 0.8616}
-{"close": 132.1999969482422, "date": "2026-12-04", "entity": "popmart", "news_articles": 0.0, "volume": 4012072.0}
+{"close": 451.1400146484375, "date": "2026-12-04", "entity": "amd", "volume": 34571500.0, "wiki_views": 137}
+{"close": 136.4499969482422, "date": "2026-12-04", "entity": "atlassian", "volume": 3030900.0, "wiki_views": 559}
+{"close": 33.279998779296875, "date": "2026-12-04", "entity": "birkenstock", "volume": 1320300.0, "wiki_views": 313}
+{"close": 215.50999450683594, "date": "2026-12-04", "entity": "bloom_energy", "news_articles": 0.0, "volume": 15269400.0, "wiki_views": 397}
+{"close": 33.84000015258789, "date": "2026-12-04", "entity": "celsius", "news_articles": 0.0, "volume": 7066800.0, "wiki_views": 299}
+{"close": 46.22999954223633, "date": "2026-12-04", "entity": "crispr", "news_articles": 0.0, "volume": 800100.0, "wiki_views": 33}
+{"close": 161.08999633789062, "date": "2026-12-04", "entity": "crocs", "volume": 759100.0, "wiki_views": 514}
+{"close": 80.30999755859375, "date": "2026-12-04", "entity": "deckers", "volume": 2854200.0, "wiki_views": 254}
+{"close": 35.36000061035156, "date": "2026-12-04", "entity": "dutch_bros", "news_articles": 0.0, "volume": 2606600.0, "wiki_views": 8}
+{"close": 123.6500015258789, "date": "2026-12-04", "entity": "elf", "news_articles": 0.0, "volume": 1221400.0, "wiki_views": 230}
+{"close": 13.010000228881836, "date": "2026-12-04", "entity": "oddity", "volume": 525900.0, "wiki_views": 18}
+{"close": 31.010000228881836, "date": "2026-12-04", "entity": "onon", "news_articles": 0.8616, "volume": 8359400.0, "wiki_views": 613}
+{"close": 132.1999969482422, "date": "2026-12-04", "entity": "popmart", "news_articles": 0.0, "volume": 4012072.0, "wiki_views": 242}
+{"close": 69.05999755859375, "date": "2026-12-04", "entity": "robinhood", "news_articles": 0.0056, "volume": 19162600.0, "wiki_views": 276}
+{"close": 410.6499938964844, "date": "2026-12-04", "entity": "tesla", "volume": 31163200.0, "wiki_views": 3081}
+{"date": "2026-12-05", "entity": "celsius", "news_articles": 0.0}
+{"date": "2026-12-05", "entity": "crispr", "news_articles": 0.0}
+{"date": "2026-12-05", "entity": "robinhood", "news_articles": 0.0362}
