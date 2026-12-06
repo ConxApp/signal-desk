@@ -2923,11 +2923,21 @@
 {"close": 132.1999969482422, "date": "2026-12-04", "entity": "popmart", "news_articles": 0.0, "volume": 4012072.0, "wiki_views": 242}
 {"close": 69.05999755859375, "date": "2026-12-04", "entity": "robinhood", "news_articles": 0.0056, "volume": 19162600.0, "wiki_views": 276}
 {"close": 410.6499938964844, "date": "2026-12-04", "entity": "tesla", "volume": 31163200.0, "wiki_views": 3081}
-{"date": "2026-12-05", "entity": "amd", "news_articles": 0.0405}
-{"date": "2026-12-05", "entity": "bloom_energy", "news_articles": 0.0405}
-{"date": "2026-12-05", "entity": "celsius", "news_articles": 0.0}
-{"date": "2026-12-05", "entity": "crispr", "news_articles": 0.0}
-{"date": "2026-12-05", "entity": "dutch_bros", "news_articles": 0.0}
-{"date": "2026-12-05", "entity": "onon", "news_articles": 0.263}
-{"date": "2026-12-05", "entity": "popmart", "news_articles": 0.0}
-{"date": "2026-12-05", "entity": "robinhood", "news_articles": 0.0202}
+{"date": "2026-12-05", "entity": "amd", "news_articles": 0.0405, "wiki_views": 133}
+{"date": "2026-12-05", "entity": "atlassian", "wiki_views": 397}
+{"date": "2026-12-05", "entity": "birkenstock", "wiki_views": 231}
+{"date": "2026-12-05", "entity": "bloom_energy", "news_articles": 0.0405, "wiki_views": 290}
+{"date": "2026-12-05", "entity": "celsius", "news_articles": 0.0, "wiki_views": 274}
+{"date": "2026-12-05", "entity": "crispr", "news_articles": 0.0, "wiki_views": 28}
+{"date": "2026-12-05", "entity": "crocs", "wiki_views": 433}
+{"date": "2026-12-05", "entity": "deckers", "wiki_views": 254}
+{"date": "2026-12-05", "entity": "dutch_bros", "news_articles": 0.0, "wiki_views": 2}
+{"date": "2026-12-05", "entity": "elf", "wiki_views": 247}
+{"date": "2026-12-05", "entity": "oddity", "wiki_views": 24}
+{"date": "2026-12-05", "entity": "onon", "news_articles": 0.263, "wiki_views": 611}
+{"date": "2026-12-05", "entity": "popmart", "news_articles": 0.0, "wiki_views": 224}
+{"date": "2026-12-05", "entity": "robinhood", "news_articles": 0.0202, "wiki_views": 149}
+{"date": "2026-12-05", "entity": "tesla", "wiki_views": 2078}
+{"date": "2026-12-06", "entity": "amd", "news_articles": 0.1712}
+{"date": "2026-12-06", "entity": "celsius", "news_articles": 0.0}
+{"date": "2026-12-06", "entity": "crispr", "news_articles": 0.0}
