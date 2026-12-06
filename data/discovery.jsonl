@@ -1,428 +1,3 @@
-{"date": "2026-07-08", "entity": "a2milk", "wiki_views": 47}
-{"close": 95.18000030517578, "date": "2026-07-08", "entity": "abbott", "volume": 10102300.0, "wiki_views": 648}
-{"close": 86.87999725341797, "date": "2026-07-08", "entity": "abercrombie", "volume": 1139000.0, "wiki_views": 522}
-{"date": "2026-07-08", "entity": "abinbev", "wiki_views": 891}
-{"date": "2026-07-08", "entity": "accent", "wiki_views": 35}
-{"close": 111.31999969482422, "date": "2026-07-08", "entity": "acushnet", "volume": 422800.0, "wiki_views": 131}
-{"close": 179.14999389648438, "date": "2026-07-08", "entity": "adidas", "volume": 887057.0, "wiki_views": 2962}
-{"close": 81.27999877929688, "date": "2026-07-08", "entity": "affirm", "volume": 4626800.0, "wiki_views": 192}
-{"close": 142.9499969482422, "date": "2026-07-08", "entity": "airbnb", "volume": 2969100.0, "wiki_views": 1637}
-{"close": 47.529998779296875, "date": "2026-07-08", "entity": "alaska_air", "volume": 4524900.0, "wiki_views": 106}
-{"date": "2026-07-08", "entity": "albertsons", "wiki_views": 681}
-{"date": "2026-07-08", "entity": "aldi", "wiki_views": 2375}
-{"close": 108.9800033569336, "date": "2026-07-08", "entity": "alibaba", "volume": 38869300.0, "wiki_views": 1301}
-{"date": "2026-07-08", "entity": "align", "wiki_views": 140}
-{"close": 3.4700000286102295, "date": "2026-07-08", "entity": "allbirds", "volume": 247500.0, "wiki_views": 388}
-{"date": "2026-07-08", "entity": "alo", "wiki_views": 637}
-{"date": "2026-07-08", "entity": "alterra", "wiki_views": 60}
-{"close": 243.6199951171875, "date": "2026-07-08", "entity": "amazon", "volume": 29653000.0, "wiki_views": 6208}
-{"date": "2026-07-08", "entity": "amc", "wiki_views": 491}
-{"close": 517.4099731445312, "date": "2026-07-08", "entity": "amd", "volume": 23768500.0, "wiki_views": 1166}
-{"close": 16.520000457763672, "date": "2026-07-08", "entity": "american_air", "volume": 176655800.0, "wiki_views": 2043}
-{"close": 16.31999969482422, "date": "2026-07-08", "entity": "americaneagle", "volume": 4144500.0, "wiki_views": 318}
-{"close": 124300.0, "date": "2026-07-08", "entity": "amorepacific", "volume": 617769.0, "wiki_views": 95}
-{"close": 103.5, "date": "2026-07-08", "entity": "anker", "volume": 3063080.0, "wiki_views": 429}
-{"close": 313.3900146484375, "date": "2026-07-08", "entity": "apple", "volume": 41323500.0, "wiki_views": 6228}
-{"close": 522.1799926757812, "date": "2026-07-08", "entity": "applovin", "volume": 4826900.0, "wiki_views": 325}
-{"close": 33.880001068115234, "date": "2026-07-08", "entity": "arcteryx", "volume": 3801600.0, "wiki_views": 386}
-{"close": 7.71999979019165, "date": "2026-07-08", "entity": "arhaus", "volume": 1241500.0, "wiki_views": 265}
-{"close": 62.09000015258789, "date": "2026-07-08", "entity": "aristocrat", "volume": 1549147.0, "wiki_views": 147}
-{"close": 145.0800018310547, "date": "2026-07-08", "entity": "aritzia", "volume": 779300.0, "wiki_views": 250}
-{"close": 300.239990234375, "date": "2026-07-08", "entity": "arm", "volume": 6128700.0, "wiki_views": 577}
-{"close": 4600.0, "date": "2026-07-08", "entity": "asics", "volume": 3193400.0, "wiki_views": 933}
-{"date": "2026-07-08", "entity": "athletic_greens", "wiki_views": 79}
-{"close": 1.3849999904632568, "date": "2026-07-08", "entity": "babybunting", "volume": 204610.0, "wiki_views": 12}
-{"close": 4053.0, "date": "2026-07-08", "entity": "bandai", "volume": 2403800.0, "wiki_views": 209}
-{"close": 9.619999885559082, "date": "2026-07-08", "entity": "bark", "volume": 25700.0, "wiki_views": 22}
-{"close": 77.12000274658203, "date": "2026-07-08", "entity": "beiersdorf", "volume": 490364.0, "wiki_views": 188}
-{"close": 78.06999969482422, "date": "2026-07-08", "entity": "bestbuy", "volume": 2746200.0, "wiki_views": 754}
-{"close": 0.6800000071525574, "date": "2026-07-08", "entity": "beyondmeat", "volume": 36279500.0, "wiki_views": 186}
-{"close": 44.2400016784668, "date": "2026-07-08", "entity": "birkenstock", "volume": 1038600.0, "wiki_views": 530}
-{"close": 86.70999908447266, "date": "2026-07-08", "entity": "bjs", "volume": 1778400.0, "wiki_views": 567}
-{"close": 76.55000305175781, "date": "2026-07-08", "entity": "block", "volume": 4932800.0, "wiki_views": 652}
-{"close": 58.599998474121094, "date": "2026-07-08", "entity": "bmw", "volume": 1856294.0, "wiki_views": 2507}
-{"close": 174.2899932861328, "date": "2026-07-08", "entity": "booking", "volume": 5003400.0, "wiki_views": 369}
-{"close": 178.27999877929688, "date": "2026-07-08", "entity": "boston_beer", "volume": 314000.0, "wiki_views": 143}
-{"date": "2026-07-08", "entity": "breville", "wiki_views": 142}
-{"close": 174.9600067138672, "date": "2026-07-08", "entity": "brinker", "volume": 1559900.0, "wiki_views": 145}
-{"close": 494.7900085449219, "date": "2026-07-08", "entity": "brooks", "volume": 4429600.0, "wiki_views": 286}
-{"close": 25.780000686645508, "date": "2026-07-08", "entity": "brownforman", "volume": 1785500.0, "wiki_views": 172}
-{"close": 30.190000534057617, "date": "2026-07-08", "entity": "buildabear", "volume": 440600.0, "wiki_views": 167}
-{"close": 3.0, "date": "2026-07-08", "entity": "bumble", "volume": 1985800.0, "wiki_views": 475}
-{"close": 1057.0, "date": "2026-07-08", "entity": "burberry", "volume": 1663433.0, "wiki_views": 417}
-{"close": 317.1600036621094, "date": "2026-07-08", "entity": "burlington", "volume": 567300.0, "wiki_views": 242}
-{"close": 85.8499984741211, "date": "2026-07-08", "entity": "byd", "volume": 26819734.0, "wiki_views": 2650}
-{"close": 29.81999969482422, "date": "2026-07-08", "entity": "caesars", "volume": 4189100.0, "wiki_views": 272}
-{"close": 5.492000102996826, "date": "2026-07-08", "entity": "campari", "volume": 7261220.0, "wiki_views": 212}
-{"close": 21.989999771118164, "date": "2026-07-08", "entity": "campbells", "volume": 9006700.0, "wiki_views": 277}
-{"close": 9.430000305175781, "date": "2026-07-08", "entity": "canadagoose", "volume": 441500.0, "wiki_views": 76}
-{"date": "2026-07-08", "entity": "canes", "wiki_views": 922}
-{"close": 3339.0, "date": "2026-07-08", "entity": "capcom", "volume": 2558800.0, "wiki_views": 1132}
-{"close": 50.29999923706055, "date": "2026-07-08", "entity": "carmax", "volume": 2491200.0, "wiki_views": 132}
-{"close": 25.639999389648438, "date": "2026-07-08", "entity": "carnival", "volume": 27594100.0, "wiki_views": 349}
-{"date": "2026-07-08", "entity": "carsales", "wiki_views": 29}
-{"close": 66.36000061035156, "date": "2026-07-08", "entity": "carvana", "volume": 11680500.0, "wiki_views": 259}
-{"close": 67.58999633789062, "date": "2026-07-08", "entity": "cava", "volume": 4080900.0, "wiki_views": 266}
-{"close": 234.5, "date": "2026-07-08", "entity": "cdprojekt", "volume": 346343.0, "wiki_views": 877}
-{"close": 30.600000381469727, "date": "2026-07-08", "entity": "celsius", "volume": 5580700.0, "wiki_views": 400}
-{"close": 11.390000343322754, "date": "2026-07-08", "entity": "chagee", "volume": 324500.0, "wiki_views": 283}
-{"close": 76.62999725341797, "date": "2026-07-08", "entity": "cheesecake", "volume": 1467700.0, "wiki_views": 454}
-{"close": 20.559999465942383, "date": "2026-07-08", "entity": "chewy", "volume": 6654700.0, "wiki_views": 223}
-{"date": "2026-07-08", "entity": "chickfila", "wiki_views": 1940}
-{"close": 20.979999542236328, "date": "2026-07-08", "entity": "chime", "volume": 3818400.0, "wiki_views": 263}
-{"close": 33.43000030517578, "date": "2026-07-08", "entity": "chipotle", "news_articles": 0.0177, "volume": 15482900.0, "wiki_views": 888}
-{"date": "2026-07-08", "entity": "chobani", "wiki_views": 282}
-{"close": 96.16999816894531, "date": "2026-07-08", "entity": "church", "volume": 2076100.0, "wiki_views": 245}
-{"date": "2026-07-08", "entity": "cinemark", "wiki_views": 173}
-{"close": 140.13999938964844, "date": "2026-07-08", "entity": "coach", "volume": 2589500.0, "wiki_views": 239}
-{"close": 83.4000015258789, "date": "2026-07-08", "entity": "cocacola", "volume": 14160000.0, "wiki_views": 1577}
-{"close": 159.36000061035156, "date": "2026-07-08", "entity": "coinbase", "volume": 4738700.0, "wiki_views": 599}
-{"close": 23.40999984741211, "date": "2026-07-08", "entity": "coles", "volume": 2826620.0, "wiki_views": 109}
-{"close": 93.04000091552734, "date": "2026-07-08", "entity": "colgate", "volume": 4178400.0, "wiki_views": 383}
-{"date": "2026-07-08", "entity": "collectors", "wiki_views": 101}
-{"close": 7.980000019073486, "date": "2026-07-08", "entity": "collinsfoods", "volume": 387068.0, "wiki_views": 25}
-{"close": 62.630001068115234, "date": "2026-07-08", "entity": "columbia", "volume": 440000.0, "wiki_views": 265}
-{"close": 23.190000534057617, "date": "2026-07-08", "entity": "comcast", "volume": 26684800.0, "wiki_views": 2238}
-{"date": "2026-07-08", "entity": "conagra", "wiki_views": 288}
-{"close": 130.33999633789062, "date": "2026-07-08", "entity": "constellation", "volume": 2426200.0, "wiki_views": 269}
-{"close": 42.88999938964844, "date": "2026-07-08", "entity": "converse", "volume": 21101500.0, "wiki_views": 386}
-{"close": 8.859999656677246, "date": "2026-07-08", "entity": "corsair", "volume": 1439600.0, "wiki_views": 184}
-{"close": 953.1300048828125, "date": "2026-07-08", "entity": "costco", "news_articles": 0.0253, "volume": 1645500.0, "wiki_views": 2056}
-{"close": 2.140000104904175, "date": "2026-07-08", "entity": "coty", "volume": 9602500.0, "wiki_views": 12}
-{"close": 19.0, "date": "2026-07-08", "entity": "coupang", "volume": 15506000.0, "wiki_views": 626}
-{"date": "2026-07-08", "entity": "cracker", "wiki_views": 470}
-{"close": 122.44000244140625, "date": "2026-07-08", "entity": "crocs", "volume": 1084800.0, "wiki_views": 753}
-{"date": "2026-07-08", "entity": "crumbl", "wiki_views": 755}
-{"date": "2026-07-08", "entity": "crunch", "wiki_views": 99}
-{"close": 73.18000030517578, "date": "2026-07-08", "entity": "danone", "volume": 1611334.0, "wiki_views": 436}
-{"close": 201.10000610351562, "date": "2026-07-08", "entity": "darden", "volume": 1781800.0, "wiki_views": 346}
-{"close": 37.08000183105469, "date": "2026-07-08", "entity": "delonghi", "volume": 143529.0, "wiki_views": 163}
-{"close": 87.29000091552734, "date": "2026-07-08", "entity": "delta", "volume": 8721300.0, "wiki_views": 2380}
-{"date": "2026-07-08", "entity": "dennys", "wiki_views": 358}
-{"date": "2026-07-08", "entity": "dexcom", "wiki_views": 203}
-{"close": 80.8499984741211, "date": "2026-07-08", "entity": "diageo", "volume": 948600.0, "wiki_views": 1155}
-{"close": 215.2100067138672, "date": "2026-07-08", "entity": "dicks", "volume": 1176100.0, "wiki_views": 459}
-{"date": "2026-07-08", "entity": "dine", "wiki_views": 103}
-{"close": 96.69999694824219, "date": "2026-07-08", "entity": "disney", "volume": 8720800.0, "wiki_views": 3197}
-{"date": "2026-07-08", "entity": "dji", "wiki_views": 695}
-{"close": 114.80000305175781, "date": "2026-07-08", "entity": "dollargeneral", "volume": 2545700.0, "wiki_views": 440}
-{"close": 123.61000061035156, "date": "2026-07-08", "entity": "dollartree", "volume": 3225400.0, "wiki_views": 379}
-{"close": 302.3500061035156, "date": "2026-07-08", "entity": "dominos", "volume": 852700.0, "wiki_views": 753}
-{"close": 16.260000228881836, "date": "2026-07-08", "entity": "dominos_au", "volume": 159940.0, "wiki_views": 30}
-{"close": 189.35000610351562, "date": "2026-07-08", "entity": "doordash", "volume": 4397700.0, "wiki_views": 988}
-{"close": 27.170000076293945, "date": "2026-07-08", "entity": "draftkings", "volume": 9810700.0, "wiki_views": 609}
-{"close": 70.19999694824219, "date": "2026-07-08", "entity": "drmartens", "volume": 1008661.0, "wiki_views": 430}
-{"close": 4639.5, "date": "2026-07-08", "entity": "drsquatch", "volume": 3874517.0, "wiki_views": 108}
-{"close": 127.56999969482422, "date": "2026-07-08", "entity": "duolingo", "volume": 897100.0, "wiki_views": 848}
-{"close": 64.93000030517578, "date": "2026-07-08", "entity": "dutchbros", "volume": 3641500.0, "wiki_views": 377}
-{"date": "2026-07-08", "entity": "dyson", "wiki_views": 561}
-{"date": "2026-07-08", "entity": "ea", "wiki_views": 1706}
-{"close": 591.2000122070312, "date": "2026-07-08", "entity": "easyjet", "volume": 10024143.0, "wiki_views": 1554}
-{"close": 115.25, "date": "2026-07-08", "entity": "ebay", "volume": 2333700.0, "wiki_views": 2423}
-{"close": 50.130001068115234, "date": "2026-07-08", "entity": "ecovacs", "volume": 4313400.0, "wiki_views": 80}
-{"date": "2026-07-08", "entity": "elanco", "wiki_views": 71}
-{"close": 74.1500015258789, "date": "2026-07-08", "entity": "elf", "volume": 2543300.0, "wiki_views": 324}
-{"close": 62.779998779296875, "date": "2026-07-08", "entity": "embracer", "volume": 522524.0, "wiki_views": 606}
-{"close": 3.4100000858306885, "date": "2026-07-08", "entity": "endeavour", "volume": 2772401.0, "wiki_views": 57}
-{"date": "2026-07-08", "entity": "equinox", "wiki_views": 153}
-{"close": 169.35000610351562, "date": "2026-07-08", "entity": "essilorluxottica", "volume": 1028938.0, "wiki_views": 463}
-{"close": 81.80000305175781, "date": "2026-07-08", "entity": "esteelauder", "volume": 3333200.0, "wiki_views": 481}
-{"close": 77.19999694824219, "date": "2026-07-08", "entity": "etsy", "volume": 2036800.0, "wiki_views": 650}
-{"close": 260.30999755859375, "date": "2026-07-08", "entity": "expedia", "volume": 1502100.0, "wiki_views": 2750}
-{"date": "2026-07-08", "entity": "f45", "wiki_views": 127}
-{"close": 375.0299987792969, "date": "2026-07-08", "entity": "ferrari", "volume": 403100.0, "wiki_views": 1837}
-{"date": "2026-07-08", "entity": "ferrero", "wiki_views": 697}
-{"close": 10.270000457763672, "date": "2026-07-08", "entity": "figs", "volume": 5435500.0, "wiki_views": 40}
-{"close": 12.40999984741211, "date": "2026-07-08", "entity": "firstwatch", "volume": 830900.0, "wiki_views": 106}
-{"close": 180.75, "date": "2026-07-08", "entity": "fivebelow", "volume": 1111700.0, "wiki_views": 241}
-{"close": 12.449999809265137, "date": "2026-07-08", "entity": "flightcentre", "volume": 1263546.0, "wiki_views": 0}
-{"date": "2026-07-08", "entity": "floordecor", "wiki_views": 56}
-{"close": 111.31999969482422, "date": "2026-07-08", "entity": "flutter", "volume": 2302900.0, "wiki_views": 370}
-{"close": 215.2100067138672, "date": "2026-07-08", "entity": "footlocker", "volume": 1176100.0, "wiki_views": 290}
-{"close": 13.5, "date": "2026-07-08", "entity": "ford", "volume": 43967600.0, "wiki_views": 2611}
-{"close": 53.38999938964844, "date": "2026-07-08", "entity": "fox", "volume": 5784700.0, "wiki_views": 978}
-{"close": 54.25, "date": "2026-07-08", "entity": "freshpet", "volume": 1649700.0, "wiki_views": 16}
-{"date": "2026-07-08", "entity": "function_health", "wiki_views": 75}
-{"date": "2026-07-08", "entity": "funko", "wiki_views": 350}
-{"close": 175.0500030517578, "date": "2026-07-08", "entity": "galderma", "volume": 244611.0, "wiki_views": 133}
-{"close": 21.700000762939453, "date": "2026-07-08", "entity": "gamestop", "volume": 3680700.0, "wiki_views": 565}
-{"close": 18.350000381469727, "date": "2026-07-08", "entity": "gap", "volume": 9010300.0, "wiki_views": 481}
-{"close": 243.52999877929688, "date": "2026-07-08", "entity": "garmin", "volume": 707100.0, "wiki_views": 680}
-{"close": 36.33000183105469, "date": "2026-07-08", "entity": "generalmills", "volume": 8874000.0, "wiki_views": 613}
-{"date": "2026-07-08", "entity": "glossier", "wiki_views": 75}
-{"date": "2026-07-08", "entity": "glp1_generic", "wiki_views": 650}
-{"close": 76.23999786376953, "date": "2026-07-08", "entity": "gm", "volume": 5273500.0, "wiki_views": 2600}
-{"close": 361.9200134277344, "date": "2026-07-08", "entity": "googlepixel", "news_articles": 0.012, "volume": 22094800.0, "wiki_views": 3247}
-{"close": 0.7310000061988831, "date": "2026-07-08", "entity": "gopro", "volume": 6089100.0, "wiki_views": 365}
-{"close": 3.809999942779541, "date": "2026-07-08", "entity": "grab", "volume": 42320400.0, "wiki_views": 420}
-{"close": 16.020000457763672, "date": "2026-07-08", "entity": "grindr", "volume": 3228000.0, "wiki_views": 589}
-{"close": 21.389999389648438, "date": "2026-07-08", "entity": "gyg", "volume": 129975.0, "wiki_views": 172}
-{"date": "2026-07-08", "entity": "gymshark", "wiki_views": 373}
-{"date": "2026-07-08", "entity": "hamilton_beach", "wiki_views": 76}
-{"close": 25.360000610351562, "date": "2026-07-08", "entity": "harley", "volume": 2274700.0, "wiki_views": 915}
-{"date": "2026-07-08", "entity": "harveynorman", "wiki_views": 208}
-{"close": 75.86000061035156, "date": "2026-07-08", "entity": "hasbro", "volume": 1887200.0, "wiki_views": 1080}
-{"date": "2026-07-08", "entity": "heineken", "wiki_views": 317}
-{"close": 12.569999694824219, "date": "2026-07-08", "entity": "herbalife", "volume": 1834900.0, "wiki_views": 590}
-{"close": 1570.5, "date": "2026-07-08", "entity": "hermes", "volume": 96510.0, "wiki_views": 1328}
-{"close": 174.41000366210938, "date": "2026-07-08", "entity": "hershey", "volume": 1864400.0, "wiki_views": 1326}
-{"close": 122.44000244140625, "date": "2026-07-08", "entity": "heydude", "volume": 1084800.0, "wiki_views": 753}
-{"close": 333.1300048828125, "date": "2026-07-08", "entity": "hilton", "volume": 1382800.0, "wiki_views": 519}
-{"date": "2026-07-08", "entity": "hims", "wiki_views": 252}
-{"close": 160.10000610351562, "date": "2026-07-08", "entity": "hm", "volume": 2126924.0, "wiki_views": 1127}
-{"close": 102.22000122070312, "date": "2026-07-08", "entity": "hoka", "volume": 1530500.0, "wiki_views": 871}
-{"close": 336.2099914550781, "date": "2026-07-08", "entity": "homedepot", "volume": 4192300.0, "wiki_views": 1731}
-{"close": 27.729999542236328, "date": "2026-07-08", "entity": "honda", "volume": 997400.0, "wiki_views": 1442}
-{"close": 24.540000915527344, "date": "2026-07-08", "entity": "hormel", "volume": 3748700.0, "wiki_views": 166}
-{"close": 187.39999389648438, "date": "2026-07-08", "entity": "hyatt", "volume": 673800.0, "wiki_views": 706}
-{"close": 25.18000030517578, "date": "2026-07-08", "entity": "hydroflask", "volume": 1274600.0, "wiki_views": 83}
-{"date": "2026-07-08", "entity": "hyperice", "wiki_views": 31}
-{"close": 462500.0, "date": "2026-07-08", "entity": "hyundai", "volume": 917535.0, "wiki_views": 1401}
-{"close": 555.6699829101562, "date": "2026-07-08", "entity": "idexx", "volume": 578500.0, "wiki_views": 81}
-{"close": 163.4600067138672, "date": "2026-07-08", "entity": "ihg", "volume": 318700.0, "wiki_views": 512}
-{"date": "2026-07-08", "entity": "ikea", "wiki_views": 1507}
-{"date": "2026-07-08", "entity": "imax", "wiki_views": 4104}
-{"date": "2026-07-08", "entity": "impossible", "wiki_views": 131}
-{"close": 54.15999984741211, "date": "2026-07-08", "entity": "inditex", "volume": 2144684.0, "wiki_views": 798}
-{"date": "2026-07-08", "entity": "innout", "wiki_views": 1122}
-{"date": "2026-07-08", "entity": "inspire", "wiki_views": 647}
-{"close": 134.7899932861328, "date": "2026-07-08", "entity": "insta360", "volume": 3991122.0, "wiki_views": 250}
-{"close": 47.72999954223633, "date": "2026-07-08", "entity": "instacart", "volume": 3439300.0, "wiki_views": 583}
-{"close": 110.23999786376953, "date": "2026-07-08", "entity": "intel", "volume": 105488100.0, "wiki_views": 2561}
-{"date": "2026-07-08", "entity": "irobot", "wiki_views": 376}
-{"date": "2026-07-08", "entity": "jackinthebox", "wiki_views": 471}
-{"close": 21.920000076293945, "date": "2026-07-08", "entity": "jakks", "volume": 45100.0, "wiki_views": 84}
-{"close": 78.58999633789062, "date": "2026-07-08", "entity": "jbhifi", "volume": 448394.0, "wiki_views": 127}
-{"close": 27.6299991607666, "date": "2026-07-08", "entity": "jd", "volume": 12038300.0, "wiki_views": 387}
-{"date": "2026-07-08", "entity": "jellycat", "wiki_views": 317}
-{"date": "2026-07-08", "entity": "jetblue", "wiki_views": 1133}
-{"date": "2026-07-08", "entity": "jollibee", "wiki_views": 880}
-{"close": 42.88999938964844, "date": "2026-07-08", "entity": "jordan", "volume": 21101500.0, "wiki_views": 1422}
-{"date": "2026-07-08", "entity": "kalshi", "wiki_views": 2291}
-{"close": 30.969999313354492, "date": "2026-07-08", "entity": "kdp", "volume": 11431400.0, "wiki_views": 927}
-{"date": "2026-07-08", "entity": "kellanova", "wiki_views": 429}
-{"close": 19.290000915527344, "date": "2026-07-08", "entity": "kenvue", "volume": 12756300.0, "wiki_views": 305}
-{"close": 239.64999389648438, "date": "2026-07-08", "entity": "kering", "volume": 346089.0, "wiki_views": 745}
-{"close": 19.030000686645508, "date": "2026-07-08", "entity": "klarna", "volume": 7669200.0, "wiki_views": 593}
-{"close": 4.269999980926514, "date": "2026-07-08", "entity": "kogan", "volume": 330820.0, "wiki_views": 41}
-{"close": 18655.0, "date": "2026-07-08", "entity": "konami", "volume": 634000.0, "wiki_views": 931}
-{"close": 24.920000076293945, "date": "2026-07-08", "entity": "kraftheinz", "volume": 9660500.0, "wiki_views": 716}
-{"close": 245000.0, "date": "2026-07-08", "entity": "krafton", "volume": 131661.0, "wiki_views": 938}
-{"close": 3.440000057220459, "date": "2026-07-08", "entity": "krispykreme", "volume": 2936200.0, "wiki_views": 852}
-{"close": 59.31999969482422, "date": "2026-07-08", "entity": "kroger", "volume": 9743500.0, "wiki_views": 1198}
-{"close": 154.89999389648438, "date": "2026-07-08", "entity": "labubu", "volume": 17778166.0, "wiki_views": 1088}
-{"close": 46.119998931884766, "date": "2026-07-08", "entity": "lambweston", "volume": 1445600.0, "wiki_views": 81}
-{"date": "2026-07-08", "entity": "lego", "wiki_views": 1995}
-{"close": 24.3700008392334, "date": "2026-07-08", "entity": "levis", "volume": 7762200.0, "wiki_views": 780}
-{"close": 41.5, "date": "2026-07-08", "entity": "lifetime", "volume": 1648000.0, "wiki_views": 107}
-{"date": "2026-07-08", "entity": "lightwonder", "wiki_views": 138}
-{"close": 1215.8299560546875, "date": "2026-07-08", "entity": "lilly", "volume": 2608600.0, "wiki_views": 1975}
-{"close": 97800.0, "date": "2026-07-08", "entity": "lindt", "volume": 96.0, "wiki_views": 336}
-{"close": 13.579999923706055, "date": "2026-07-08", "entity": "lionsgate", "volume": 2488900.0, "wiki_views": 522}
-{"date": "2026-07-08", "entity": "liquiddeath", "wiki_views": 527}
-{"close": 182.13999938964844, "date": "2026-07-08", "entity": "livenation", "volume": 1478100.0, "wiki_views": 521}
-{"close": 97.86000061035156, "date": "2026-07-08", "entity": "logitech", "volume": 978100.0, "wiki_views": 390}
-{"close": 380.75, "date": "2026-07-08", "entity": "loreal", "volume": 397180.0, "wiki_views": 909}
-{"close": 16.760000228881836, "date": "2026-07-08", "entity": "lovesac", "volume": 232500.0, "wiki_views": 36}
-{"close": 22.639999389648438, "date": "2026-07-08", "entity": "lovisa", "volume": 258438.0, "wiki_views": 7}
-{"close": 212.85000610351562, "date": "2026-07-08", "entity": "lowes", "volume": 2994700.0, "wiki_views": 1076}
-{"close": 5.820000171661377, "date": "2026-07-08", "entity": "lucid", "volume": 9662700.0, "wiki_views": 1062}
-{"close": 33.540000915527344, "date": "2026-07-08", "entity": "luckin", "volume": 1649800.0, "wiki_views": 476}
-{"close": 113.62000274658203, "date": "2026-07-08", "entity": "lululemon", "volume": 2830000.0, "wiki_views": 1230}
-{"close": 484.8999938964844, "date": "2026-07-08", "entity": "lvmh", "volume": 562427.0, "wiki_views": 2064}
-{"close": 15.170000076293945, "date": "2026-07-08", "entity": "lyft", "volume": 10246800.0, "wiki_views": 332}
-{"close": 371.1600036621094, "date": "2026-07-08", "entity": "marriott", "volume": 1391600.0, "wiki_views": 1100}
-{"date": "2026-07-08", "entity": "mars", "wiki_views": 227}
-{"close": 38.36000061035156, "date": "2026-07-08", "entity": "match", "volume": 2986100.0, "wiki_views": 505}
-{"close": 13.170000076293945, "date": "2026-07-08", "entity": "mattel", "volume": 5223000.0, "wiki_views": 987}
-{"close": 278.25, "date": "2026-07-08", "entity": "mcdonalds", "news_articles": 0.0177, "volume": 4735900.0, "wiki_views": 3437}
-{"close": 80.9000015258789, "date": "2026-07-08", "entity": "meituan", "volume": 72737280.0, "wiki_views": 201}
-{"date": "2026-07-08", "entity": "mercadolibre", "wiki_views": 364}
-{"close": 44.125, "date": "2026-07-08", "entity": "mercedes", "volume": 3334118.0, "wiki_views": 962}
-{"close": 603.1199951171875, "date": "2026-07-08", "entity": "meta", "volume": 13606500.0, "wiki_views": 5188}
-{"close": 46.599998474121094, "date": "2026-07-08", "entity": "mgm", "volume": 2600200.0, "wiki_views": 498}
-{"close": 17.899999618530273, "date": "2026-07-08", "entity": "michaelkors", "volume": 5962600.0, "wiki_views": 95}
-{"close": 383.3399963378906, "date": "2026-07-08", "entity": "microsoft", "volume": 25908300.0, "wiki_views": 7285}
-{"close": 214.1999969482422, "date": "2026-07-08", "entity": "mixue", "volume": 296308.0, "wiki_views": 873}
-{"close": 38.790000915527344, "date": "2026-07-08", "entity": "molson", "volume": 4024100.0, "wiki_views": 498}
-{"close": 50.099998474121094, "date": "2026-07-08", "entity": "moncler", "volume": 1099816.0, "wiki_views": 252}
-{"close": 59.47999954223633, "date": "2026-07-08", "entity": "mondelez", "volume": 8908600.0, "wiki_views": 1214}
-{"close": 47.57500076293945, "date": "2026-07-08", "entity": "monster", "volume": 10642400.0, "wiki_views": 384}
-{"close": 0.29499998688697815, "date": "2026-07-08", "entity": "myer", "volume": 2296206.0, "wiki_views": 78}
-{"close": 84.11000061035156, "date": "2026-07-08", "entity": "nestle", "volume": 4571096.0, "wiki_views": 1934}
-{"close": 133.27999877929688, "date": "2026-07-08", "entity": "netease", "volume": 1202600.0, "wiki_views": 854}
-{"close": 75.58999633789062, "date": "2026-07-08", "entity": "netflix", "volume": 34373500.0, "wiki_views": 6168}
-{"date": "2026-07-08", "entity": "newbalance", "wiki_views": 776}
-{"close": 2295.5, "date": "2026-07-08", "entity": "nexon", "volume": 2750700.0, "wiki_views": 578}
-{"date": "2026-07-08", "entity": "nickscali", "wiki_views": 13}
-{"close": 42.88999938964844, "date": "2026-07-08", "entity": "nike", "volume": 21101500.0, "wiki_views": 2361}
-{"close": 10.850000381469727, "date": "2026-07-08", "entity": "nintendo", "volume": 1510600.0, "wiki_views": 2929}
-{"close": 16.020000457763672, "date": "2026-07-08", "entity": "northface", "volume": 6077900.0, "wiki_views": 481}
-{"close": 18.469999313354492, "date": "2026-07-08", "entity": "norwegian", "volume": 19870000.0, "wiki_views": 129}
-{"close": 48.88999938964844, "date": "2026-07-08", "entity": "novo", "volume": 9137800.0, "wiki_views": 669}
-{"close": 13.369999885559082, "date": "2026-07-08", "entity": "nubank", "volume": 65780800.0, "wiki_views": 305}
-{"date": "2026-07-08", "entity": "nuskin", "wiki_views": 76}
-{"close": 204.1199951171875, "date": "2026-07-08", "entity": "nvidia", "volume": 147419100.0, "wiki_views": 6030}
-{"date": "2026-07-08", "entity": "oatly", "wiki_views": 116}
-{"close": 16.520000457763672, "date": "2026-07-08", "entity": "oddity", "volume": 930800.0, "wiki_views": 48}
-{"close": 2.069999933242798, "date": "2026-07-08", "entity": "olaplex", "volume": 0.0, "wiki_views": 76}
-{"date": "2026-07-08", "entity": "olipop", "wiki_views": 199}
-{"close": 61.880001068115234, "date": "2026-07-08", "entity": "ollies", "volume": 6295100.0, "wiki_views": 215}
-{"close": 36.380001068115234, "date": "2026-07-08", "entity": "on_running", "volume": 3392200.0, "wiki_views": 1936}
-{"date": "2026-07-08", "entity": "orangetheory", "wiki_views": 152}
-{"date": "2026-07-08", "entity": "oscar", "wiki_views": 200}
-{"date": "2026-07-08", "entity": "oura", "wiki_views": 320}
-{"date": "2026-07-08", "entity": "owala", "wiki_views": 10}
-{"date": "2026-07-08", "entity": "pandaexpress", "wiki_views": 544}
-{"close": 775.0, "date": "2026-07-08", "entity": "pandora", "volume": 269719.0, "wiki_views": 221}
-{"close": 33.88999938964844, "date": "2026-07-08", "entity": "papajohns", "volume": 694900.0, "wiki_views": 651}
-{"close": 128.89999389648438, "date": "2026-07-08", "entity": "paradox", "volume": 142263.0, "wiki_views": 652}
-{"close": 9.75, "date": "2026-07-08", "entity": "paramount", "volume": 6541300.0, "wiki_views": 2058}
-{"date": "2026-07-08", "entity": "patagonia", "wiki_views": 391}
-{"close": 44.529998779296875, "date": "2026-07-08", "entity": "paypal", "volume": 9601100.0, "wiki_views": 2310}
-{"close": 84.73999786376953, "date": "2026-07-08", "entity": "pdd", "volume": 8246600.0, "wiki_views": 503}
-{"close": 5.78000020980835, "date": "2026-07-08", "entity": "peloton", "volume": 8798000.0, "wiki_views": 165}
-{"close": 142.50999450683594, "date": "2026-07-08", "entity": "pepsi", "volume": 8997900.0, "wiki_views": 1824}
-{"close": 64.16000366210938, "date": "2026-07-08", "entity": "pernod", "volume": 759920.0, "wiki_views": 384}
-{"close": 2.5899999141693115, "date": "2026-07-08", "entity": "petco", "volume": 1687000.0, "wiki_views": 132}
-{"date": "2026-07-08", "entity": "petsmart", "wiki_views": 149}
-{"close": 148.39999389648438, "date": "2026-07-08", "entity": "pg", "volume": 14272300.0, "wiki_views": 1421}
-{"close": 22.530000686645508, "date": "2026-07-08", "entity": "pinterest", "volume": 14094700.0, "wiki_views": 4169}
-{"date": "2026-07-08", "entity": "planetfitness", "wiki_views": 252}
-{"date": "2026-07-08", "entity": "playtika", "wiki_views": 89}
-{"close": 10.850000381469727, "date": "2026-07-08", "entity": "pokemon_tcg", "volume": 1510600.0, "wiki_views": 773}
-{"close": 65.6500015258789, "date": "2026-07-08", "entity": "polaris", "volume": 794600.0, "wiki_views": 192}
-{"close": 154.89999389648438, "date": "2026-07-08", "entity": "popmart", "volume": 17778166.0, "wiki_views": 333}
-{"close": 46.130001068115234, "date": "2026-07-08", "entity": "porsche", "volume": 417167.0, "wiki_views": 1584}
-{"close": 4.579999923706055, "date": "2026-07-08", "entity": "portillos", "volume": 1082400.0, "wiki_views": 213}
-{"close": 85.91000366210938, "date": "2026-07-08", "entity": "post", "volume": 916800.0, "wiki_views": 130}
-{"close": 40.2400016784668, "date": "2026-07-08", "entity": "prada", "volume": 2651996.0, "wiki_views": 565}
-{"date": "2026-07-08", "entity": "prime_hydration", "wiki_views": 526}
-{"close": 23.65999984741211, "date": "2026-07-08", "entity": "primo", "volume": 4139100.0, "wiki_views": 96}
-{"close": 16.829999923706055, "date": "2026-07-08", "entity": "puig", "volume": 509393.0, "wiki_views": 167}
-{"close": 27.610000610351562, "date": "2026-07-08", "entity": "puma", "volume": 570308.0, "wiki_views": 1427}
-{"close": 10.550000190734863, "date": "2026-07-08", "entity": "qantas", "volume": 5841774.0, "wiki_views": 1127}
-{"close": 186.55999755859375, "date": "2026-07-08", "entity": "qualcomm", "volume": 10306800.0, "wiki_views": 1215}
-{"close": 380.3599853515625, "date": "2026-07-08", "entity": "ralphlauren", "volume": 780900.0, "wiki_views": 482}
-{"date": "2026-07-08", "entity": "rarebeauty", "wiki_views": 154}
-{"close": 74.44999694824219, "date": "2026-07-08", "entity": "rbi", "volume": 3894000.0, "wiki_views": 514}
-{"close": 146.25, "date": "2026-07-08", "entity": "rea", "volume": 344910.0, "wiki_views": 91}
-{"date": "2026-07-08", "entity": "redbull", "wiki_views": 2433}
-{"close": 195.30999755859375, "date": "2026-07-08", "entity": "reddit", "volume": 2823800.0, "wiki_views": 6399}
-{"date": "2026-07-08", "entity": "revolut", "wiki_views": 1760}
-{"close": 162.58999633789062, "date": "2026-07-08", "entity": "rh", "volume": 1040700.0, "wiki_views": 196}
-{"close": 180.85000610351562, "date": "2026-07-08", "entity": "richemont", "volume": 1068306.0, "wiki_views": 523}
-{"close": 16.65999984741211, "date": "2026-07-08", "entity": "rivian", "volume": 110859000.0, "wiki_views": 1663}
-{"close": 113.52999877929688, "date": "2026-07-08", "entity": "robinhood", "volume": 18287200.0, "wiki_views": 948}
-{"close": 55.119998931884766, "date": "2026-07-08", "entity": "roblox", "volume": 6157500.0, "wiki_views": 7773}
-{"close": 96.19000244140625, "date": "2026-07-08", "entity": "roborock", "volume": 5077085.0, "wiki_views": 131}
-{"close": 139.25, "date": "2026-07-08", "entity": "roku", "volume": 3707700.0, "wiki_views": 308}
-{"close": 217.72000122070312, "date": "2026-07-08", "entity": "ross", "volume": 2369100.0, "wiki_views": 335}
-{"date": "2026-07-08", "entity": "rover", "wiki_views": 27}
-{"close": 280.95001220703125, "date": "2026-07-08", "entity": "royalcaribbean", "volume": 2232500.0, "wiki_views": 511}
-{"date": "2026-07-08", "entity": "ryanair", "wiki_views": 2090}
-{"close": 14.3100004196167, "date": "2026-07-08", "entity": "sallybeauty", "volume": 1360800.0, "wiki_views": 54}
-{"close": 33.880001068115234, "date": "2026-07-08", "entity": "salomon", "volume": 3801600.0, "wiki_views": 368}
-{"close": 277500.0, "date": "2026-07-08", "entity": "samsung", "volume": 33525758.0, "wiki_views": 1770}
-{"close": 105.30999755859375, "date": "2026-07-08", "entity": "sea", "volume": 5048400.0, "wiki_views": 219}
-{"close": 13.329999923706055, "date": "2026-07-08", "entity": "seek", "volume": 1270921.0, "wiki_views": 43}
-{"close": 2441.0, "date": "2026-07-08", "entity": "sega", "volume": 774500.0, "wiki_views": 221}
-{"close": 54.2599983215332, "date": "2026-07-08", "entity": "shakeshack", "volume": 2086900.0, "wiki_views": 606}
-{"close": 146.49000549316406, "date": "2026-07-08", "entity": "sharkninja", "volume": 1171000.0, "wiki_views": 651}
-{"date": "2026-07-08", "entity": "shein", "wiki_views": 1036}
-{"close": 2787.0, "date": "2026-07-08", "entity": "shiseido", "volume": 3278900.0, "wiki_views": 182}
-{"close": 81.45999908447266, "date": "2026-07-08", "entity": "signet", "volume": 664200.0, "wiki_views": 76}
-{"close": 12.84000015258789, "date": "2026-07-08", "entity": "simplygood", "volume": 2626600.0, "wiki_views": 19}
-{"close": 18.65999984741211, "date": "2026-07-08", "entity": "sixflags", "volume": 2589600.0, "wiki_views": 1223}
-{"date": "2026-07-08", "entity": "skechers", "wiki_views": 576}
-{"date": "2026-07-08", "entity": "skims", "wiki_views": 414}
-{"date": "2026-07-08", "entity": "sleepnumber", "wiki_views": 86}
-{"close": 112.31999969482422, "date": "2026-07-08", "entity": "smucker", "volume": 1909400.0, "wiki_views": 747}
-{"close": 4.630000114440918, "date": "2026-07-08", "entity": "snap", "volume": 30912200.0, "wiki_views": 549}
-{"close": 17.729999542236328, "date": "2026-07-08", "entity": "sofi", "volume": 90231100.0, "wiki_views": 532}
-{"date": "2026-07-08", "entity": "sonny_angel", "wiki_views": 151}
-{"close": 13.819999694824219, "date": "2026-07-08", "entity": "sonos", "volume": 1645700.0, "wiki_views": 191}
-{"close": 21.149999618530273, "date": "2026-07-08", "entity": "sony", "volume": 4961400.0, "wiki_views": 2924}
-{"close": 48.65999984741211, "date": "2026-07-08", "entity": "southwest", "volume": 5682900.0, "wiki_views": 1398}
-{"date": "2026-07-08", "entity": "spectrum_brands", "wiki_views": 77}
-{"date": "2026-07-08", "entity": "spinmaster", "wiki_views": 355}
-{"close": 485.2200012207031, "date": "2026-07-08", "entity": "spotify", "volume": 1688000.0, "wiki_views": 2558}
-{"close": 80.26000213623047, "date": "2026-07-08", "entity": "sprouts", "volume": 3131800.0, "wiki_views": 226}
-{"date": "2026-07-08", "entity": "squareenix", "wiki_views": 1247}
-{"close": 494.7900085449219, "date": "2026-07-08", "entity": "squishmallows", "volume": 4429600.0, "wiki_views": 185}
-{"date": "2026-07-08", "entity": "stanley", "wiki_views": 321}
-{"close": 103.87000274658203, "date": "2026-07-08", "entity": "starbucks", "volume": 7084100.0, "wiki_views": 1797}
-{"close": 29.34000015258789, "date": "2026-07-08", "entity": "starz", "volume": 86600.0, "wiki_views": 457}
-{"close": 5.400000095367432, "date": "2026-07-08", "entity": "stellantis", "volume": 20031500.0, "wiki_views": 3034}
-{"date": "2026-07-08", "entity": "swatch", "wiki_views": 447}
-{"close": 7.849999904632568, "date": "2026-07-08", "entity": "sweetgreen", "volume": 4695400.0, "wiki_views": 145}
-{"close": 251.3800048828125, "date": "2026-07-08", "entity": "taketwo", "volume": 1543900.0, "wiki_views": 1923}
-{"close": 5.21999979019165, "date": "2026-07-08", "entity": "talkspace", "volume": 2453668.0, "wiki_views": 28}
-{"close": 132.4199981689453, "date": "2026-07-08", "entity": "target", "news_articles": 9.1405, "volume": 6780300.0, "wiki_views": 1389}
-{"close": 9.069999694824219, "date": "2026-07-08", "entity": "teladoc", "volume": 3432600.0, "wiki_views": 111}
-{"close": 5.400000095367432, "date": "2026-07-08", "entity": "templewebster", "volume": 2147669.0, "wiki_views": 8}
-{"close": 73.18000030517578, "date": "2026-07-08", "entity": "tempursealy", "volume": 2027000.0, "wiki_views": 86}
-{"close": 478.79998779296875, "date": "2026-07-08", "entity": "tencent", "volume": 56278627.0, "wiki_views": 2150}
-{"close": 394.05999755859375, "date": "2026-07-08", "entity": "tesla", "volume": 33844900.0, "wiki_views": 2992}
-{"close": 181.67999267578125, "date": "2026-07-08", "entity": "texasroadhouse", "volume": 934000.0, "wiki_views": 433}
-{"close": 16.020000457763672, "date": "2026-07-08", "entity": "timberland", "volume": 6077900.0, "wiki_views": 220}
-{"close": 152.7899932861328, "date": "2026-07-08", "entity": "tjx", "volume": 4624800.0, "wiki_views": 404}
-{"date": "2026-07-08", "entity": "topgolf", "wiki_views": 176}
-{"date": "2026-07-08", "entity": "topps", "wiki_views": 317}
-{"close": 177.14999389648438, "date": "2026-07-08", "entity": "toyota", "volume": 406900.0, "wiki_views": 2528}
-{"close": 29.579999923706055, "date": "2026-07-08", "entity": "tractorsupply", "volume": 7629800.0, "wiki_views": 173}
-{"date": "2026-07-08", "entity": "traderjoes", "wiki_views": 1252}
-{"date": "2026-07-08", "entity": "treasurywine", "wiki_views": 39}
-{"close": 41.380001068115234, "date": "2026-07-08", "entity": "trip_com", "volume": 2538600.0, "wiki_views": 271}
-{"close": 13.210000038146973, "date": "2026-07-08", "entity": "tripadvisor", "volume": 3534700.0, "wiki_views": 257}
-{"close": 26.440000534057617, "date": "2026-07-08", "entity": "trupanion", "volume": 370500.0, "wiki_views": 14}
-{"close": 12.550000190734863, "date": "2026-07-08", "entity": "turtlebeach", "volume": 264400.0, "wiki_views": 70}
-{"date": "2026-07-08", "entity": "tyson", "wiki_views": 422}
-{"close": 73.5999984741211, "date": "2026-07-08", "entity": "uber", "volume": 12612900.0, "wiki_views": 1549}
-{"close": 5.849999904632568, "date": "2026-07-08", "entity": "ubisoft", "volume": 1033828.0, "wiki_views": 1798}
-{"close": 102.22000122070312, "date": "2026-07-08", "entity": "ugg", "volume": 1530500.0, "wiki_views": 163}
-{"date": "2026-07-08", "entity": "ulta", "wiki_views": 220}
-{"date": "2026-07-08", "entity": "underdog", "wiki_views": 99}
-{"close": 4639.5, "date": "2026-07-08", "entity": "unilever", "volume": 3874517.0, "wiki_views": 1734}
-{"close": 87100.0, "date": "2026-07-08", "entity": "uniqlo", "volume": 1332000.0, "wiki_views": 1128}
-{"close": 126.22000122070312, "date": "2026-07-08", "entity": "united", "volume": 5526600.0, "wiki_views": 3126}
-{"date": "2026-07-08", "entity": "unity", "wiki_views": 952}
-{"date": "2026-07-08", "entity": "universalstore", "wiki_views": 17}
-{"date": "2026-07-08", "entity": "urban", "wiki_views": 158}
-{"date": "2026-07-08", "entity": "utz", "wiki_views": 303}
-{"close": 143.6300048828125, "date": "2026-07-08", "entity": "vail", "volume": 1130700.0, "wiki_views": 99}
-{"close": 16.020000457763672, "date": "2026-07-08", "entity": "vans", "volume": 6077900.0, "wiki_views": 288}
-{"date": "2026-07-08", "entity": "victoriassecret", "wiki_views": 753}
-{"date": "2026-07-08", "entity": "viking", "wiki_views": 288}
-{"date": "2026-07-08", "entity": "vitacoco", "wiki_views": 109}
-{"close": 12.319999694824219, "date": "2026-07-08", "entity": "vital_farms", "volume": 1724400.0, "wiki_views": 31}
-{"date": "2026-07-08", "entity": "vuori", "wiki_views": 233}
-{"close": 72.37999725341797, "date": "2026-07-08", "entity": "vw", "volume": 1284329.0, "wiki_views": 1889}
-{"date": "2026-07-08", "entity": "wag", "wiki_views": 37}
-{"close": 113.0999984741211, "date": "2026-07-08", "entity": "walmart", "volume": 19892000.0, "wiki_views": 3553}
-{"close": 86.73999786376953, "date": "2026-07-08", "entity": "wayfair", "volume": 4497300.0, "wiki_views": 378}
-{"close": 26.149999618530273, "date": "2026-07-08", "entity": "wbd", "volume": 10614100.0, "wiki_views": 2032}
-{"date": "2026-07-08", "entity": "weber", "wiki_views": 114}
-{"close": 0.42500001192092896, "date": "2026-07-08", "entity": "webjet", "volume": 441816.0, "wiki_views": 30}
-{"close": 7.449999809265137, "date": "2026-07-08", "entity": "wendys", "volume": 13413300.0, "wiki_views": 922}
-{"close": 90.18000030517578, "date": "2026-07-08", "entity": "wesfarmers", "volume": 1673746.0, "wiki_views": 242}
-{"close": 37.66999816894531, "date": "2026-07-08", "entity": "whirlpool", "volume": 3970900.0, "wiki_views": 509}
-{"date": "2026-07-08", "entity": "whoop", "wiki_views": 410}
-{"close": 218.32000732421875, "date": "2026-07-08", "entity": "williamssonoma", "volume": 1034800.0, "wiki_views": 54}
-{"close": 158.47000122070312, "date": "2026-07-08", "entity": "wingstop", "volume": 1840700.0, "wiki_views": 403}
-{"close": 957.4000244140625, "date": "2026-07-08", "entity": "wise", "volume": 1278923.0, "wiki_views": 797}
-{"close": 1128.0, "date": "2026-07-08", "entity": "wizz", "volume": 1199075.0, "wiki_views": 1711}
-{"date": "2026-07-08", "entity": "wkkellogg", "wiki_views": 267}
-{"close": 39.900001525878906, "date": "2026-07-08", "entity": "woolworths", "volume": 1816445.0, "wiki_views": 200}
-{"close": 15.6899995803833, "date": "2026-07-08", "entity": "ww", "volume": 76000.0, "wiki_views": 228}
-{"date": "2026-07-08", "entity": "xero", "wiki_views": 343}
-{"close": 25.299999237060547, "date": "2026-07-08", "entity": "xiaomi", "volume": 409721593.0, "wiki_views": 1198}
-{"close": 6.78000020980835, "date": "2026-07-08", "entity": "xponential", "volume": 826000.0, "wiki_views": 27}
-{"close": 47.7400016784668, "date": "2026-07-08", "entity": "yeti", "volume": 713900.0, "wiki_views": 126}
-{"close": 165.25, "date": "2026-07-08", "entity": "yum", "volume": 2540800.0, "wiki_views": 1090}
-{"date": "2026-07-08", "entity": "zevia", "wiki_views": 71}
-{"close": 3.0999999046325684, "date": "2026-07-08", "entity": "zip", "volume": 14898026.0, "wiki_views": 52}
-{"date": "2026-07-08", "entity": "zoetis", "wiki_views": 115}
 {"date": "2026-07-09", "entity": "a2milk", "wiki_views": 33}
 {"close": 94.4000015258789, "date": "2026-07-09", "entity": "abbott", "volume": 8357800.0, "wiki_views": 579}
 {"close": 89.2300033569336, "date": "2026-07-09", "entity": "abercrombie", "volume": 769300.0, "wiki_views": 546}
@@ -63318,7 +62893,7 @@
 {"date": "2026-12-03", "entity": "loreal", "wiki_views": 666}
 {"date": "2026-12-03", "entity": "lovesac", "wiki_views": 44}
 {"date": "2026-12-03", "entity": "lovisa", "wiki_views": 5}
-{"app_rank": 0, "date": "2026-12-03", "entity": "lowes", "wiki_views": 566}
+{"app_rank": 0, "close": 238.0800018310547, "date": "2026-12-03", "entity": "lowes", "volume": 2238500.0, "wiki_views": 566}
 {"date": "2026-12-03", "entity": "lucid", "wiki_views": 738}
 {"date": "2026-12-03", "entity": "luckin", "wiki_views": 297}
 {"date": "2026-12-03", "entity": "lululemon", "wiki_views": 1020}
@@ -63745,7 +63320,7 @@
 {"date": "2026-12-04", "entity": "loreal", "wiki_views": 647}
 {"date": "2026-12-04", "entity": "lovesac", "wiki_views": 36}
 {"date": "2026-12-04", "entity": "lovisa", "wiki_views": 11}
-{"app_rank": 0, "date": "2026-12-04", "entity": "lowes", "wiki_views": 411}
+{"app_rank": 0, "close": 239.52999877929688, "date": "2026-12-04", "entity": "lowes", "volume": 2583300.0, "wiki_views": 411}
 {"date": "2026-12-04", "entity": "lucid", "wiki_views": 738}
 {"date": "2026-12-04", "entity": "luckin", "wiki_views": 288}
 {"date": "2026-12-04", "entity": "lululemon", "wiki_views": 1146}
@@ -64103,3 +63678,160 @@
 {"app_rank": 0, "date": "2026-12-05", "entity": "ww"}
 {"app_rank": 78, "date": "2026-12-05", "entity": "yum"}
 {"app_rank": 0, "date": "2026-12-05", "entity": "zip"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "adidas"}
+{"app_rank": 94, "date": "2026-12-06", "entity": "affirm"}
+{"app_rank": 70, "date": "2026-12-06", "entity": "airbnb"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "alaska_air"}
+{"app_rank": 18, "date": "2026-12-06", "entity": "alibaba"}
+{"app_rank": 22, "date": "2026-12-06", "entity": "amazon"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "amc"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "american_air"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "apple"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "aristocrat"}
+{"app_rank": 71, "date": "2026-12-06", "entity": "bestbuy"}
+{"app_rank": 43, "date": "2026-12-06", "entity": "block"}
+{"app_rank": 68, "date": "2026-12-06", "entity": "booking"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "bumble"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "caesars"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "carmax"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "carnival"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "carsales"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "carvana"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "chewy"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "chime"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "chipotle"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "cinemark"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "coinbase"}
+{"app_rank": 65, "date": "2026-12-06", "entity": "coles"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "comcast"}
+{"app_rank": 58, "date": "2026-12-06", "entity": "costco"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "crumbl"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "crunch"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "delta"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "dexcom"}
+{"app_rank": 73, "date": "2026-12-06", "entity": "disney"}
+{"app_rank": 99, "date": "2026-12-06", "entity": "dominos"}
+{"app_rank": 26, "date": "2026-12-06", "entity": "doordash"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "draftkings"}
+{"app_rank": 96, "date": "2026-12-06", "entity": "duolingo"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "dutchbros"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ea"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "easyjet"}
+{"app_rank": 87, "date": "2026-12-06", "entity": "ebay"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "endeavour"}
+{"app_rank": 37, "date": "2026-12-06", "entity": "etsy"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "expedia"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "flutter"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ford"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "fox"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "function_health"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "gamestop"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "gm"}
+{"app_rank": 10, "date": "2026-12-06", "entity": "googlepixel"}
+{"app_rank": 48, "date": "2026-12-06", "entity": "grab"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "grindr"}
+{"app_rank": 54, "date": "2026-12-06", "entity": "gyg"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "harveynorman"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "hilton"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "hims"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "hingehealth"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "hm"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "homedepot"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "hyatt"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ihg"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ikea"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "inditex"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "instacart"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "jbhifi"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "jetblue"}
+{"app_rank": 16, "date": "2026-12-06", "entity": "kalshi"}
+{"app_rank": 66, "date": "2026-12-06", "entity": "klarna"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "krafton"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "lifetime"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "lightwonder"}
+{"app_rank": 11, "date": "2026-12-06", "entity": "livenation"}
+{"app_rank": 64, "date": "2026-12-06", "entity": "lowes"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "lvmh"}
+{"app_rank": 76, "date": "2026-12-06", "entity": "lyft"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "marriott"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "match"}
+{"app_rank": 35, "date": "2026-12-06", "entity": "mcdonalds"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "mercadolibre"}
+{"app_rank": 17, "date": "2026-12-06", "entity": "meta"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "mgm"}
+{"app_rank": 61, "date": "2026-12-06", "entity": "microsoft"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "myer"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "netease"}
+{"app_rank": 17, "date": "2026-12-06", "entity": "netflix", "trends_hit": 2000}
+{"app_rank": 0, "date": "2026-12-06", "entity": "nexon"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "nike"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "nintendo"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "norwegian"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "nubank"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "oscar"}
+{"app_rank": 77, "date": "2026-12-06", "entity": "oura"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "papajohns"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "paramount", "trends_hit": 100}
+{"app_rank": 48, "date": "2026-12-06", "entity": "paypal"}
+{"app_rank": 11, "date": "2026-12-06", "entity": "pdd"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "peloton"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "petco"}
+{"app_rank": 59, "date": "2026-12-06", "entity": "pinterest"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "planetfitness"}
+{"app_rank": 85, "date": "2026-12-06", "entity": "qantas"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "rbi"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "rea"}
+{"app_rank": 29, "date": "2026-12-06", "entity": "reddit"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "revolut"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "rivian"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "robinhood"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "roblox"}
+{"app_rank": 81, "date": "2026-12-06", "entity": "roku"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "rover"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "royalcaribbean"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "rush_street"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ryanair"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "sea"}
+{"app_rank": 88, "date": "2026-12-06", "entity": "seek"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "shakeshack"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "shein"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "sixflags"}
+{"app_rank": 68, "date": "2026-12-06", "entity": "snap"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "sofi"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "sony"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "southwest"}
+{"app_rank": 13, "date": "2026-12-06", "entity": "spotify"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "starbucks"}
+{"app_rank": 28, "date": "2026-12-06", "entity": "starz"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "stellantis"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "sweetgreen"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "taketwo"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "talkspace"}
+{"app_rank": 56, "date": "2026-12-06", "entity": "target"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "teladoc"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "templewebster"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "tencent"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "tesla"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "topgolf"}
+{"app_rank": 62, "date": "2026-12-06", "entity": "trip_com"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "tripadvisor"}
+{"app_rank": 7, "date": "2026-12-06", "entity": "uber"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ulta"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "underdog"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "united"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "vail"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "viking"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "wag"}
+{"app_rank": 25, "date": "2026-12-06", "entity": "walmart"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "wayfair"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "wbd"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "wendys"}
+{"app_rank": 41, "date": "2026-12-06", "entity": "wesfarmers"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "whoop"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "wingstop"}
+{"app_rank": 39, "date": "2026-12-06", "entity": "wise"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "wizz"}
+{"app_rank": 27, "date": "2026-12-06", "entity": "woolworths"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "ww"}
+{"app_rank": 89, "date": "2026-12-06", "entity": "yum"}
+{"app_rank": 0, "date": "2026-12-06", "entity": "zip"}
