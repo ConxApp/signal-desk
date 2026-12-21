@@ -3115,7 +3115,7 @@
 {"close": 111.44000244140625, "date": "2026-12-17", "entity": "elf", "news_articles": 0.0, "volume": 761000.0, "wiki_views": 140}
 {"close": 12.5600004196167, "date": "2026-12-17", "entity": "oddity", "volume": 586600.0, "wiki_views": 21}
 {"close": 28.670000076293945, "date": "2026-12-17", "entity": "onon", "news_articles": 0.295, "volume": 6445900.0, "wiki_views": 517}
-{"close": 133.8000030517578, "date": "2026-12-17", "entity": "popmart", "volume": 4103841.0, "wiki_views": 214}
+{"close": 133.8000030517578, "date": "2026-12-17", "entity": "popmart", "news_articles": 0.0, "volume": 4103841.0, "wiki_views": 214}
 {"close": 72.43000030517578, "date": "2026-12-17", "entity": "robinhood", "news_articles": 0.0, "volume": 25384500.0, "wiki_views": 171}
 {"close": 376.0299987792969, "date": "2026-12-17", "entity": "tesla", "trends_hit": 200, "volume": 26664600.0, "wiki_views": 2004}
 {"close": 512.8400268554688, "date": "2026-12-18", "entity": "amd", "volume": 35012400.0, "wiki_views": 93}
@@ -3145,12 +3145,35 @@
 {"date": "2026-12-19", "entity": "elf", "news_articles": 0.0, "wiki_views": 135}
 {"date": "2026-12-19", "entity": "oddity", "wiki_views": 15}
 {"date": "2026-12-19", "entity": "onon", "news_articles": 0.3854, "wiki_views": 565}
-{"date": "2026-12-19", "entity": "popmart", "wiki_views": 225}
+{"date": "2026-12-19", "entity": "popmart", "news_articles": 0.0, "wiki_views": 225}
 {"date": "2026-12-19", "entity": "robinhood", "news_articles": 0.0, "wiki_views": 123}
 {"date": "2026-12-19", "entity": "tesla", "wiki_views": 1751}
-{"date": "2026-12-20", "entity": "amd", "news_articles": 0.0}
-{"date": "2026-12-20", "entity": "crispr", "news_articles": 0.0}
+{"date": "2026-12-20", "entity": "amd", "news_articles": 0.0, "wiki_views": 88}
+{"date": "2026-12-20", "entity": "atlassian", "wiki_views": 299}
+{"date": "2026-12-20", "entity": "birkenstock", "wiki_views": 254}
+{"date": "2026-12-20", "entity": "bloom_energy", "wiki_views": 149}
+{"date": "2026-12-20", "entity": "celsius", "wiki_views": 206}
+{"date": "2026-12-20", "entity": "crispr", "news_articles": 0.0, "wiki_views": 16}
 {"date": "2026-12-20", "entity": "crocs", "news_articles": 0.0}
-{"date": "2026-12-20", "entity": "deckers", "news_articles": 0.0}
+{"date": "2026-12-20", "entity": "deckers", "news_articles": 0.0, "wiki_views": 250}
+{"date": "2026-12-20", "entity": "dutch_bros", "wiki_views": 1}
 {"date": "2026-12-20", "entity": "elf", "news_articles": 0.0}
-{"date": "2026-12-20", "entity": "onon", "news_articles": 0.2274}
+{"date": "2026-12-20", "entity": "oddity", "wiki_views": 22}
+{"date": "2026-12-20", "entity": "onon", "news_articles": 0.2274, "wiki_views": 628}
+{"date": "2026-12-20", "entity": "popmart", "news_articles": 0.0, "wiki_views": 261}
+{"date": "2026-12-20", "entity": "robinhood", "wiki_views": 113}
+{"date": "2026-12-20", "entity": "tesla", "wiki_views": 1783}
+{"close": 496.3900146484375, "date": "2026-12-21", "entity": "amd", "volume": 0.0}
+{"close": 129.89999389648438, "date": "2026-12-21", "entity": "atlassian", "volume": 0.0}
+{"close": 27.014999389648438, "date": "2026-12-21", "entity": "birkenstock", "volume": 0.0}
+{"close": 207.47000122070312, "date": "2026-12-21", "entity": "bloom_energy", "volume": 0.0}
+{"close": 33.56999969482422, "date": "2026-12-21", "entity": "celsius", "volume": 0.0}
+{"close": 41.13999938964844, "date": "2026-12-21", "entity": "crispr", "volume": 0.0}
+{"close": 144.53500366210938, "date": "2026-12-21", "entity": "crocs", "volume": 0.0}
+{"close": 75.86000061035156, "date": "2026-12-21", "entity": "deckers", "volume": 0.0}
+{"close": 32.96039962768555, "date": "2026-12-21", "entity": "dutch_bros", "volume": 0.0}
+{"close": 104.31500244140625, "date": "2026-12-21", "entity": "elf", "volume": 0.0}
+{"close": 12.09000015258789, "date": "2026-12-21", "entity": "oddity", "volume": 0.0}
+{"close": 28.165000915527344, "date": "2026-12-21", "entity": "onon", "volume": 0.0}
+{"close": 75.08499908447266, "date": "2026-12-21", "entity": "robinhood", "volume": 0.0}
+{"close": 393.42498779296875, "date": "2026-12-21", "entity": "tesla", "volume": 0.0}
