@@ -3223,8 +3223,20 @@
 {"close": 141.3000030517578, "date": "2026-12-24", "entity": "popmart", "news_articles": 0.0, "volume": 0.0, "wiki_views": 212}
 {"close": 76.63999938964844, "date": "2026-12-24", "entity": "robinhood", "news_articles": 0.0, "volume": 15538300.0, "wiki_views": 160}
 {"close": 393.5199890136719, "date": "2026-12-24", "entity": "tesla", "trends_hit": 100, "volume": 13762900.0, "wiki_views": 1981}
-{"date": "2026-12-25", "entity": "bloom_energy", "news_articles": 0.0}
-{"date": "2026-12-25", "entity": "celsius", "news_articles": 0.0}
-{"date": "2026-12-25", "entity": "crispr", "news_articles": 0.0}
-{"date": "2026-12-25", "entity": "deckers", "news_articles": 0.0}
-{"date": "2026-12-25", "entity": "onon", "news_articles": 0.5055}
+{"date": "2026-12-25", "entity": "amd", "wiki_views": 73}
+{"date": "2026-12-25", "entity": "atlassian", "wiki_views": 295}
+{"date": "2026-12-25", "entity": "birkenstock", "wiki_views": 408}
+{"date": "2026-12-25", "entity": "bloom_energy", "news_articles": 0.0, "wiki_views": 187}
+{"date": "2026-12-25", "entity": "celsius", "news_articles": 0.0, "wiki_views": 156}
+{"date": "2026-12-25", "entity": "crispr", "news_articles": 0.0, "wiki_views": 29}
+{"date": "2026-12-25", "entity": "crocs", "wiki_views": 501}
+{"date": "2026-12-25", "entity": "deckers", "news_articles": 0.0, "wiki_views": 205}
+{"date": "2026-12-25", "entity": "dutch_bros", "wiki_views": 4}
+{"date": "2026-12-25", "entity": "elf", "wiki_views": 153}
+{"date": "2026-12-25", "entity": "oddity", "wiki_views": 38}
+{"date": "2026-12-25", "entity": "onon", "news_articles": 0.5055, "wiki_views": 796}
+{"date": "2026-12-25", "entity": "popmart", "news_articles": 0.0, "wiki_views": 234}
+{"date": "2026-12-25", "entity": "robinhood", "wiki_views": 144}
+{"date": "2026-12-25", "entity": "tesla", "wiki_views": 1945}
+{"date": "2026-12-26", "entity": "deckers", "news_articles": 0.0}
+{"date": "2026-12-26", "entity": "popmart", "news_articles": 0.0}
